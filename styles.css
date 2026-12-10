@@ -10929,7 +10929,6 @@ hr.divider-light {
 header.masthead {
   padding-top: 10rem;
   padding-bottom: calc(10rem - 4.5rem);
-  background: 100%, url("kuvat/lion2.webp");
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -10938,6 +10937,46 @@ header.masthead {
 header.masthead h1, header.masthead .h1 {
   font-size: 2.25rem;
 }
+
+.masthead {
+    position: relative;
+    overflow: hidden;
+}
+
+.masthead .carousel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.masthead .carousel-inner,
+.masthead .carousel-item {
+    height: 100%;
+}
+
+.masthead .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Teksti kuvakarusellin päälle */
+.masthead .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Tummentaa taustakuvaa */
+.masthead .carousel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
 @media (min-width: 992px) {
   header.masthead {
     height: 100vh;
