@@ -1,0 +1,29 @@
+[
+    {
+        "id": "serengeti",
+        "nimi": "Serengeti",
+        "maa": "Tansania",
+        "kuvaus": "Serengeti tunnetaan laajoista savanneistaan ja eläinten vuosittaisesta vaelluksesta.",
+        "pinta-ala": "14 763 km²",
+        "latitude": -2.3333,
+        "longitude": 34.8333
+    },
+    {
+        "id": "masai-mara",
+        "nimi": "Masai Mara",
+        "maa": "Kenia",
+        "kuvaus": "Masai Mara on tunnettu monipuolisesta eläimistöstään ja savannimaisemistaan.",
+        "pinta-ala": "1 510 km²",
+        "latitude": -1.5,
+        "longitude": 35.1439
+    },
+    {
+        "id": "kruger",
+        "nimi": "Krugerin kansallispuisto",
+        "maa": "Etelä-Afrikka",
+        "kuvaus": "Krugerin kansallispuisto on yksi Afrikan tunnetuimmista safarikohteista.",
+        "pinta-ala": "19 485 km²",
+        "latitude": -23.9884,
+        "longitude": 31.5547
+    }
+]
