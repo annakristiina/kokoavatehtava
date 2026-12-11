@@ -9515,6 +9515,9 @@ header.masthead h1, header.masthead .h1 {
 
 /* Pudotusvalikko */
 #kohdeValikko {
+    position: relative;
+    z-index: 2; 
+    pointer-events: auto;
     padding: 12px 18px;
     font-size: 1.1rem;
     border: 1px solid #a4ad99;
