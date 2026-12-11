@@ -9452,6 +9452,7 @@ header.masthead h1, header.masthead .h1 {
 .matkakohteet {
     padding: 80px 0;
     background-color: #f5f0e6;
+    text-align: center;
 }
 
 /* Osion otsikon väri, paino ja kirjainväli */
