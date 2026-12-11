@@ -9268,8 +9268,24 @@ body {
 }
 
 /* Sivun yhteiset osio- ja painiketekniikat */
-.page-section {
+.page-varaa {
   padding: 8rem 0;
+  background-color: #E8DCC5;
+  color: #354b35 !important;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.page-otayhteytta {
+    background-color: #f5f0e6;
+    margin-bottom: 0px;
+}
+
+.page-otayhteytta h2 {
+    color: #354b35 !important;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 30px;
 }
 
 .text-white-75 {
