@@ -7868,7 +7868,6 @@ header.masthead h1, header.masthead .h1 {
     line-height: 1.7;
 }
 
-
 /* Säätietojen kortti */
 .saakortti {
     max-width: 500px;
@@ -7957,6 +7956,7 @@ header.masthead h1, header.masthead .h1 {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    
 }
 
 .elainvalinta h2 {
