@@ -22,21 +22,27 @@ async function haeElaimet() {
 
                 if (elain) {
 
-                    document.getElementById("elainTiedot").innerHTML = `
-                        <div class="elainkortti">
 
-                            <h3>${elain.nimi}</h3>
+        document.getElementById("elainTiedot").innerHTML = `
+            <div class="elainkortti">
 
-                            <p>${elain.kuvaus}</p>
+                <h3>${elain.nimi}</h3>
 
-                            <p><strong>Ravinto:</strong> ${elain.ravinto}</p>
+                <img src="kuvat/${elain.kuva}"
+                    alt="${elain.nimi}"
+                    class="elainkuva">
 
-                            <p><strong>Elintavat:</strong> ${elain.elintavat}</p>
+                <p>${elain.kuvaus}</p>
 
-                            <p><strong>Elinympäristö:</strong> ${elain.elinymparisto}</p>
+                <p><strong>Ravinto:</strong> ${elain.ravinto}</p>
 
-                        </div>
-                    `;
+                <p><strong>Elintavat:</strong> ${elain.elintavat}</p>
+
+                <p><strong>Elinympäristö:</strong> ${elain.elinymparisto}</p>
+
+            </div>
+        `;
+
 
                 } else {
 

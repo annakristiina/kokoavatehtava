@@ -7996,6 +7996,22 @@ header.masthead h1, header.masthead .h1 {
     margin-bottom: 20px;
 }
 
+.elainkuva {
+    width: 100%;
+    max-width: 550px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px auto 25px;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .elainkuva {
+        height: 230px;
+    }
+}
+
 /* Mobiilinäkymä */
 @media (max-width: 600px) {
 
