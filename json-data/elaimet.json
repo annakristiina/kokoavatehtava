@@ -3,6 +3,7 @@
     {
         "id": "leijona",
         "nimi": "Leijona",
+        "kuva": "leijonat.webp",
         "kuvaus": "Leijona on suuri kissaeläin, joka tunnetaan erityisesti uroksen näyttävästä harjasta.",
         "ravinto": "Seeprat, antiloopit ja muut suuret kasvinsyöjät.",
         "elintavat": "Leijonat elävät laumoissa ja metsästävät usein yhdessä.",
@@ -11,6 +12,7 @@
     {
         "id": "elefantti",
         "nimi": "Elefantti",
+        "kuva": "elefantti.webp",
         "kuvaus": "Afrikannorsu on maailman suurin nykyisin elävä maaeläin. Sillä on suuret korvat ja pitkä kärsä.",
         "ravinto": "Ruoho, lehdet, oksat, kuori ja hedelmät.",
         "elintavat": "Elefantit elävät laumoissa, joita johtaa usein vanhempi naaras.",
@@ -19,6 +21,7 @@
     {
         "id": "puhveli",
         "nimi": "Afrikanpuhveli",
+        "kuva": "buffalo2.webp",
         "kuvaus": "Afrikanpuhveli on suurikokoinen nautaeläin, jolla on voimakkaat ja kaarevat sarvet.",
         "ravinto": "Pääasiassa ruoho.",
         "elintavat": "Puhvelit elävät laumoissa ja liikkuvat usein yhdessä.",
@@ -27,6 +30,7 @@
     {
         "id": "sarvikuono",
         "nimi": "Sarvikuono",
+        "kuva": "rhino.webp",
         "kuvaus": "Sarvikuono on suuri ja vahvarakenteinen kasvinsyöjä, jonka tunnistaa sen kuonossa olevasta sarvesta tai sarvista.",
         "ravinto": "Ruoho, lehdet ja oksat lajista riippuen.",
         "elintavat": "Sarvikuonot elävät yleensä yksin, mutta emät liikkuvat poikastensa kanssa.",
@@ -35,6 +39,7 @@
     {
         "id": "leopardi",
         "nimi": "Leopardi",
+        "kuva": "leopardi2.webp",
         "kuvaus": "Leopardi on ketterä ja täplikäs kissaeläin, joka osaa kiivetä erinomaisesti puissa.",
         "ravinto": "Antiloopit, jyrsijät, linnut ja muut pienet tai keskikokoiset eläimet.",
         "elintavat": "Leopardit elävät yleensä yksin ja metsästävät pääasiassa hämärässä ja yöllä.",
