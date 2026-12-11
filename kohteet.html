@@ -37,11 +37,10 @@
         </nav>
 
         <main>
-            <section class="kohdevalinta">
-
+            <section>
                 <h2>Valitse matkakohde</h2>
 
-                <select id="kohdeValikko">
+                <select id="kohdeValikko" style="position: relative; z-index: 9999; pointer-events: auto;">
                     <option value="">Valitse kohde</option>
                     <option value="serengeti">Serengeti</option>
                     <option value="masai-mara">Masai Mara</option>
@@ -49,10 +48,11 @@
                 </select>
 
                 <div id="kohteenTiedot"></div>
-            </section>
 
-            <script src="javascript/matkakohteet.js"></script>
+            </section>
         </main>
+
+        <script src="javascript/matkakohteet.js"></script>
 
                 <!-- Call to action-->
         <section class="page-section bg-dark text-white">
