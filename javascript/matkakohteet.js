@@ -44,8 +44,6 @@ async function haeKohteet() {
     }
 }
 
-
-
 function muutaSaaTekstiksi(koodi) {
 
     if (koodi === 0) {
@@ -70,7 +68,6 @@ function muutaSaaTekstiksi(koodi) {
         return "🌡️ Tuntematon säätila";
     }
 }
-
 
 async function haeSaa(lat, lon) {
 
@@ -125,7 +122,6 @@ async function haeSaa(lat, lon) {
             </div>
         `;
 
-
     } catch (error) {
         console.error("Säätietojen virhe:", error);
 
@@ -135,5 +131,3 @@ async function haeSaa(lat, lon) {
 }
 
 haeKohteet();
-
-
