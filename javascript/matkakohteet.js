@@ -22,10 +22,12 @@ async function haeKohteet() {
                 if (kohde) {
 
                     document.getElementById("kohteenTiedot").innerHTML = `
-                        <h3>${kohde.nimi}</h3>
-                        <p>Maa: ${kohde.maa}</p>
-                        <p>${kohde.kuvaus}</p>
-                        <p>Pinta-ala: ${kohde["pinta-ala"]}</p>
+                        <div class="kohdekortti">
+                            <h3>${kohde.nimi}</h3>
+                            <p>Maa: ${kohde.maa}</p>
+                            <p>${kohde.kuvaus}</p>
+                            <p>Pinta-ala: ${kohde["pinta-ala"]}</p>
+                        </div>
                     `;
 
                     haeSaa(kohde.latitude, kohde.longitude);
@@ -43,30 +45,32 @@ async function haeKohteet() {
 }
 
 
+
 function muutaSaaTekstiksi(koodi) {
 
     if (koodi === 0) {
-        return "Selkeää";
+        return "☀️ Selkeää";
     } else if (koodi === 1) {
-        return "Enimmäkseen selkeää";
+        return "🌤️ Enimmäkseen selkeää";
     } else if (koodi === 2) {
-        return "Puolipilvistä";
+        return "⛅ Puolipilvistä";
     } else if (koodi === 3) {
-        return "Pilvistä";
+        return "☁️ Pilvistä";
     } else if (koodi >= 45 && koodi <= 48) {
-        return "Sumua";
+        return "🌫️ Sumua";
     } else if (koodi >= 51 && koodi <= 67) {
-        return "Tihkua tai sadetta";
+        return "🌧️ Tihkua tai sadetta";
     } else if (koodi >= 71 && koodi <= 77) {
-        return "Lumisadetta";
+        return "❄️ Lumisadetta";
     } else if (koodi >= 80 && koodi <= 82) {
-        return "Sadekuuroja";
+        return "🌦️ Sadekuuroja";
     } else if (koodi >= 95 && koodi <= 99) {
-        return "Ukkosta";
+        return "⛈️ Ukkosta";
     } else {
-        return "Tuntematon säätila";
+        return "🌡️ Tuntematon säätila";
     }
 }
+
 
 async function haeSaa(lat, lon) {
 
@@ -91,17 +95,38 @@ async function haeSaa(lat, lon) {
         let nyt = new Date();
         let aika = nyt.toLocaleString("fi-FI");
 
+
         document.getElementById("saaTiedot").innerHTML = `
-            <h3>Sää kohteessa nyt:</h3>
-            <p><b>${aika}</b></p>
-            <p>Lämpötila: ${lampotila} °C</p>
-            <p>Tuntuu kuin: ${tuntuu} °C</p>
-            <p>Ilmankosteus: ${kosteus} %</p>
-            <p>Säätila: ${saaTekstina}</p>
+            <div class="saakortti">
+
+                <h2>Sää kohteessa nyt</h2>
+
+                <p><b>${aika}</b></p>
+
+                <div class="saaotsikko">
+
+                    <span class="saasymboli">${saaTekstina.split(" ")[0]}</span>
+                    <span>${saaTekstina.substring(saaTekstina.indexOf(" ") + 1)}</span>
+                </div>
+
+                <p class="lampotila">${lampotila} °C</p>
+
+                <div class="saatiedot">
+                    <div>
+                        <span>Tuntuu kuin</span>
+                        <strong>${tuntuu} °C</strong>
+                    </div>
+
+                    <div>
+                        <span>Ilmankosteus</span>
+                        <strong>${kosteus} %</strong>
+                    </div>
+                </div>
+            </div>
         `;
 
-    } catch (error) {
 
+    } catch (error) {
         console.error("Säätietojen virhe:", error);
 
         document.getElementById("saaTiedot").innerHTML =
