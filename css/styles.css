@@ -257,30 +257,6 @@ textarea {
   resize: vertical;
 }
 
-fieldset {
-  min-width: 0;
-  padding: 0;
-  margin: 0;
-  border: 0;
-}
-
-legend {
-  float: left;
-  width: 100%;
-  padding: 0;
-  margin-bottom: 0.5rem;
-  font-size: calc(1.275rem + 0.3vw);
-  line-height: inherit;
-}
-@media (min-width: 1200px) {
-  legend {
-    font-size: 1.5rem;
-  }
-}
-legend + * {
-  clear: left;
-}
-
 ::-webkit-datetime-edit-fields-wrapper,
 ::-webkit-datetime-edit-text,
 ::-webkit-datetime-edit-minute,
@@ -5547,6 +5523,7 @@ textarea.form-control-lg {
   }
 }
 
+/* Sivun yhteiset osiot */
 html {
   height: 100%;
   scroll-padding-top: calc(4.5rem - 1px);
@@ -5564,18 +5541,6 @@ body {
   color: #354b35 !important;
   font-weight: bold;
   letter-spacing: 2px;
-}
-
-.page-otayhteytta {
-    background-color: #f5f0e6;
-    margin-bottom: 0px;
-}
-
-.page-otayhteytta h2 {
-    color: #354b35 !important;
-    font-weight: bold;
-    letter-spacing: 2px;
-    padding: 30px;
 }
 
 .text-white-75 {
@@ -5819,19 +5784,6 @@ header.masthead h1, header.masthead .h1 {
     line-height: 1.6;
 }
 
-/* Matkakohteen valinta */
-.kohdevalinta {
-    max-width: 900px;
-    margin: 60px auto;
-    padding: 20px;
-    text-align: center;
-}
-
-.kohdevalinta h2 {
-    color: #394b38;
-    margin-bottom: 35px;
-}
-
 /* Pudotusvalikko */
 #kohdeValikko {
     position: relative;
@@ -5872,12 +5824,6 @@ header.masthead h1, header.masthead .h1 {
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
     text-align: center;
-}
-
-.saakortti h3 {
-    color: #394b38;
-    font-size: 1.7rem;
-    margin-bottom: 20px;
 }
 
 /* Sääsymboli ja säätila */
@@ -5930,10 +5876,6 @@ header.masthead h1, header.masthead .h1 {
 @media (max-width: 600px) {
     .saakortti {
         padding: 20px;
-    }
-
-    .saakortti h3 {
-        font-size: 1.4rem;
     }
 
     .lampotila {
