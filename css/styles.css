@@ -4880,16 +4880,17 @@ section.page-varaa .btn-light {
 
 /* Pudotusvalikko */
 #kohdeValikko {
-    position: relative;
-    z-index: 2; 
-    pointer-events: auto;
+    width: 350px;
+    max-width: 100%;
     padding: 12px 18px;
-    font-size: 1.1rem;
-    border: 1px solid #a4ad99;
-    border-radius: 8px;
+    font-size: 1.2rem;
+    border: 2px solid #394b38;
+    border-radius: 10px;
     background-color: white;
     cursor: pointer;
-    margin-bottom: 25px;
+    position: relative;
+    z-index: 2;
+    pointer-events: auto;
 }
 
 /* Kohteen tiedot */
@@ -4986,7 +4987,10 @@ section.page-varaa .btn-light {
 }
 
 .elainvalinta h2 {
-    color: #394b38;
+    color: #354b35 !important;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 30px;
     margin-bottom: 30px;
 }
 
