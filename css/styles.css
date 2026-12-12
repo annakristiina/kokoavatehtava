@@ -8026,3 +8026,10 @@ header.masthead h1, header.masthead .h1 {
     }
 }
 
+.rakennetaan {
+  height: 400px;
+  text-align: center;
+  padding: 80px 0;
+  background-color: #f5f0e6;
+  text-align: center;
+}
